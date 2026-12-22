@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bhoomika Bhayani — Portfolio</title>
+<meta name="claude:search" content="Portfolio of an instructional designer and industrial psychologist, laid out like an editorial magazine. An animated ink doodle shows a tangled scribble untangling into an arrow, followed by three projects with phone mockups, full case studies for an AI airline customer-service simulation and a dementia-care branching scenario, confidential client work, a four-step design approach and contact details with a CV download.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Caveat:wght@600;700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light; --bg:#FAF9F5; --card:#FFFFFF; --ink:#16181D; --soft:#3A3D45; --muted:#62666F; --line:#E6E3DB; --blue:#2340C9; --blue-l:#E9EDFC; --orange:#E0622A; --orange-l:#FCEDE5; --green:#1E8A5A; --disp:"Fraunces",Georgia,serif; --hand:"Caveat",cursive; --sans:"Hanken Grotesk",system-ui,sans-serif; --ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box; min-width:0}
+html{scroll-behavior:smooth; scroll-padding-top:84px; overflow-x:clip}
+body{margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 var(--sans); -webkit-font-smoothing:antialiased; overflow-x:clip}
+a{color:inherit}
+img,svg{display:block}
+.wrap{max-width:1200px; margin:0 auto; padding:0 clamp(18px,4vw,40px)}
+h1,h2,h3{font-family:var(--disp); font-weight:600; letter-spacing:-.015em; line-height:1.05; margin:0}
+.hand{font-family:var(--hand); font-weight:700}
+.btn{display:inline-flex; align-items:center; gap:10px; border-radius:999px; padding:14px 22px; font-weight:700; font-size:15.5px; text-decoration:none; border:1.6px solid var(--ink); transition:transform .2s var(--ease), background .2s, color .2s}
+.btn.dark{background:var(--ink); color:#fff}
+.btn.dark:hover{background:var(--blue); border-color:var(--blue); transform:translateY(-2px)}
+.btn.line:hover{background:var(--ink); color:#fff; transform:translateY(-2px)}
+.btn .ar{transition:transform .25s var(--ease)} .btn:hover .ar{transform:translateX(4px)}
+.reveal{opacity:0; transform:translateY(26px); transition:opacity .8s var(--ease), transform .8s var(--ease)}
+.reveal.in{opacity:1; transform:none}
+.view{display:none} .view.on{display:block; animation:viewIn .6s var(--ease)}
+@keyframes viewIn{from{opacity:0; transform:translateY(14px)} to{opacity:1; transform:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important; transition:none!important} .reveal{opacity:1; transform:none}}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<style>
+header{position:sticky; top:0; z-index:30; background:color-mix(in srgb,var(--bg) 86%,transparent); backdrop-filter:blur(10px); border-bottom:1px solid transparent; transition:border-color .3s}
+header.sc{border-color:var(--line)}
+.nav{display:flex; align-items:center; justify-content:space-between; height:68px; gap:14px}
+.logo{font-family:var(--disp); font-weight:700; font-size:24px; text-decoration:none; color:var(--ink)}
+.logo span{color:var(--orange)}
+.links{display:flex; align-items:center; gap:24px}
+.links a.l{text-decoration:none; font-weight:600; font-size:15px; position:relative}
+.links a.l::after{content:""; position:absolute; left:0; right:0; bottom:-4px; height:2px; background:var(--orange); transform:scaleX(0); transform-origin:left; transition:transform .3s var(--ease)}
+.links a.l:hover::after{transform:scaleX(1)}
+.links .btn{padding:10px 16px; font-size:14px}
+@media (max-width:680px){.links a.l{display:none} .links{gap:10px}}
+#prog{position:fixed; left:0; top:0; height:3px; width:0; background:var(--orange); z-index:40}
+</style>
+<div id="prog"></div>
+<header id="hdr">
+  <div class="wrap nav">
+    <a class="logo" href="#top" data-home>Bhoomika<span>.</span></a>
+    <nav class="links">
+      <a class="l" href="#work" data-home>Work</a>
+      <a class="l" href="#approach" data-home>Approach</a>
+      <a class="l" href="#about" data-home>About</a>
+      <a class="btn dark cvlink" href="cv.pdf" target="_blank" rel="noopener">Download CV</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- =================== HOME =================== -->
+<div class="view on" id="v-home">
+
+<style>
+.hero{padding:clamp(34px,6vw,80px) 0 clamp(30px,5vw,60px)}
+.hgrid{display:grid; grid-template-columns:1.2fr .8fr; gap:clamp(20px,4vw,56px); align-items:center}
+@media (max-width:860px){.hgrid{grid-template-columns:1fr}}
+.avail{display:inline-flex; align-items:center; gap:9px; font-size:14px; font-weight:600; background:var(--card); border:1px solid var(--line); border-radius:999px; padding:7px 14px 7px 11px}
+.avail i{width:9px; height:9px; border-radius:50%; background:var(--green); box-shadow:0 0 0 0 rgba(30,138,90,.5); animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(30,138,90,0)} 100%{box-shadow:0 0 0 0 rgba(30,138,90,0)}}
+.hero h1{font-size:clamp(40px,6.4vw,80px); line-height:1.02; margin:22px 0 20px; font-weight:500}
+.hero h1 em{font-style:italic; font-weight:600; color:var(--blue)}
+.hero h1 .u{position:relative; white-space:nowrap}
+.hero h1 .u svg{position:absolute; left:-2%; bottom:-.12em; width:104%; height:.32em; overflow:visible}
+.hero h1 .u path{stroke-dasharray:1; stroke-dashoffset:1; animation:drawU 1.1s var(--ease) 1.2s forwards}
+@keyframes drawU{to{stroke-dashoffset:0}}
+.kw{display:inline-block; overflow:hidden; vertical-align:bottom; padding-bottom:.08em; margin-bottom:-.08em}
+.kw>*{display:inline-block; animation:kwUp .95s var(--ease) both}
+@keyframes kwUp{from{transform:translateY(110%)} to{transform:none}}
+.sub{font-size:clamp(17px,1.6vw,19.5px); color:var(--soft); max-width:54ch; margin:0 0 28px}
+.ctas{display:flex; flex-wrap:wrap; gap:12px}
+.ink{width:100%; max-width:440px; margin:0 auto; overflow:visible}
+.ink .lbl{font-family:var(--hand); font-weight:700; font-size:30px; fill:var(--blue)}
+.ink .l1{fill:var(--muted)} .ink .l2{text-anchor:middle}
+.ink.play .scr{stroke-dasharray:1; stroke-dashoffset:1; animation:inkDraw 2.2s cubic-bezier(.45,.1,.35,1) .5s forwards, inkDim .8s ease 3.1s forwards}
+.ink.play .clean{stroke-dasharray:1; stroke-dashoffset:1; animation:inkDraw 1.3s var(--ease) 2.8s forwards}
+.ink.play .head,.ink.play .dots{opacity:0; animation:fade .35s ease 4s forwards}
+.ink.play .star{opacity:0; transform-origin:424px 80px; animation:pop .6s cubic-bezier(.2,1.6,.4,1) 4.15s forwards, spin 9s linear 4.8s infinite}
+.ink.play .l1{opacity:0; animation:fade .6s ease 1.3s forwards}
+.ink.play .l2{opacity:0; animation:fade .6s ease 4.3s forwards}
+.inkcap{text-align:center; font-family:var(--hand); font-weight:700; font-size:25px; color:var(--orange); transform:rotate(-3deg); margin:-4px 0 0; opacity:0; animation:fade .6s ease 4.8s forwards}
+@keyframes inkDraw{to{stroke-dashoffset:0}} @keyframes inkDim{to{opacity:.28}} @keyframes fade{to{opacity:1}}
+@keyframes pop{from{opacity:0; transform:scale(0) rotate(-40deg)} to{opacity:1; transform:none}} @keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.ink *,.inkcap{opacity:1!important; stroke-dashoffset:0!important} .ink .scr{opacity:.28!important}}
+.proof{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); border-top:1px solid var(--line); border-bottom:1px solid var(--line); margin-top:clamp(30px,5vw,56px)}
+.proof div{padding:22px 18px; border-left:1px solid var(--line)}
+.proof div:first-child{border-left:0; padding-left:0}
+.proof b{display:block; font-family:var(--disp); font-weight:600; font-size:clamp(30px,3.6vw,44px); line-height:1}
+.proof span{font-size:14.5px; color:var(--muted)}
+@media (max-width:760px){.proof{grid-template-columns:1fr 1fr} .proof div:nth-child(3){border-left:0; padding-left:0} .proof div:nth-child(n+3){border-top:1px solid var(--line)}}
+</style>
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hgrid">
+      <div>
+        <span class="avail"><i></i>Taking freelance projects for 2027</span>
+        <h1 id="h1"><span class="w">I close the gap between what people</span> <span class="w"><em>know</em></span> <span class="w">and what they</span> <span class="u w">actually do.<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M4 13 C 80 4, 200 4, 296 11" fill="none" stroke="#E0622A" stroke-width="5" stroke-linecap="round"/></svg></span></h1>
+        <p class="sub">I'm Bhoomika, an instructional designer and industrial psychologist in Mumbai. I design practice-based learning (branching scenarios, AI role-plays, micro-courses) and I build the technology it runs on.</p>
+        <div class="ctas">
+          <a class="btn dark" href="#work" data-home>See case studies <span class="ar">&rarr;</span></a>
+          <a class="btn line cvlink" href="cv.pdf" target="_blank" rel="noopener">Download CV</a>
+        </div>
+      </div>
+      <div>
+        <svg class="ink play" id="ink" viewBox="0 0 460 430" role="img" aria-label="A tangled scribble labelled 'what people know' untangles into a clean arrow pointing to 'what they actually do'">
+          <path class="scr" pathLength="1" d="M40 330 C 60 260, 140 250, 130 310 C 120 370, 50 360, 70 300 C 90 240, 190 260, 170 330 C 155 380, 90 380, 100 320 C 110 270, 200 280, 190 340 C 182 385, 120 360, 150 300 C 170 262, 225 292, 205 322" fill="none" stroke="#16181D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path class="clean" pathLength="1" d="M205 322 C 262 334, 302 262, 302 202 C 302 142, 345 108, 398 94" fill="none" stroke="#2340C9" stroke-width="4.2" stroke-linecap="round"/>
+          <path class="head" d="M398 94 L379 85 M398 94 L385 110" fill="none" stroke="#2340C9" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <g class="star"><path d="M424 66 C 425 76, 428 79, 438 80 C 428 81, 425 84, 424 94 C 423 84, 420 81, 410 80 C 420 79, 423 76, 424 66Z" fill="#E0622A"/></g>
+          <g class="dots" fill="#E0622A"><circle cx="262" cy="318" r="3"/><circle cx="318" cy="150" r="2.5"/><circle cx="360" cy="124" r="2"/></g>
+          <text class="lbl l1" x="34" y="412">what people know</text>
+          <text class="lbl l2" x="300" y="48">what they actually do</text>
+        </svg>
+        <p class="inkcap">that gap is my job</p>
+      </div>
+    </div>
+    <div class="proof reveal">
+      <div><b data-count="15">15</b><span>+ courses designed for client companies</span></div>
+      <div><b data-count="250">250</b><span>+ learners reached</span></div>
+      <div><b>1</b><span>full LMS built and shipped, live today</span></div>
+      <div><b>MA</b><span>industrial psychology</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<style>
+.ticker{background:var(--ink); color:#F6F4EC; overflow:hidden; padding:17px 0; transform:rotate(-1.4deg) scaleX(1.05); margin:22px 0 0}
+.tk{display:flex; width:max-content; animation:tk 34s linear infinite; font-family:var(--disp); font-size:clamp(20px,2.6vw,30px); white-space:nowrap}
+.tk span{padding-right:46px} .tk span::after{content:"\2726"; color:var(--orange); margin-left:46px}
+.ticker:hover .tk{animation-play-state:paused}
+@keyframes tk{to{transform:translateX(-50%)}}
+</style>
+<div class="ticker" aria-hidden="true"><div class="tk"><span>Branching scenarios</span><span>AI role-play</span><span>Micro-courses</span><span>Behaviour design</span><span>Facilitator guides</span><span>LMS builds</span><span>Training video</span><span>Branching scenarios</span><span>AI role-play</span><span>Micro-courses</span><span>Behaviour design</span><span>Facilitator guides</span><span>LMS builds</span><span>Training video</span></div></div>
+
+<!-- WORK -->
+<style>
+.sec{padding:clamp(70px,10vw,130px) 0 0}
+.shead{display:flex; justify-content:space-between; align-items:end; gap:24px; flex-wrap:wrap; margin-bottom:clamp(30px,5vw,56px)}
+.shead h2{font-size:clamp(36px,5vw,64px); font-weight:500}
+.shead h2 em{font-style:italic; color:var(--blue)}
+.shead p{max-width:44ch; color:var(--muted); margin:0; font-size:16px}
+.proj{display:grid; grid-template-columns:1.05fr .95fr; gap:clamp(20px,4vw,56px); align-items:center; padding:clamp(26px,4vw,44px) 0; border-top:1px solid var(--line)}
+.proj:nth-of-type(even) .pv{order:2}
+@media (max-width:860px){.proj{grid-template-columns:1fr} .proj:nth-of-type(even) .pv{order:0}}
+.pv{border-radius:28px; aspect-ratio:5/4; display:grid; place-items:center; position:relative; overflow:hidden; transition:transform .6s var(--ease)}
+.pv::before{content:""; position:absolute; inset:0; background:radial-gradient(circle at 30% 20%, rgba(255,255,255,.22), transparent 55%)}
+.proj:hover .pv{transform:scale(.985)}
+.phone{width:min(58%,250px); aspect-ratio:9/18.5; background:#0E0F12; border-radius:34px; padding:9px; box-shadow:0 40px 70px -30px rgba(0,0,0,.6); position:relative; transform:rotate(-4deg) translateY(6px); transition:transform .8s var(--ease)}
+.proj:hover .phone{transform:rotate(0) translateY(-6px)}
+@media (min-width:861px){.pv .phone{width:33%}}
+.phone::before{content:""; position:absolute; top:15px; left:50%; width:30%; height:6px; margin-left:-15%; border-radius:9px; background:#24262B; z-index:2}
+.scr2{width:100%; height:100%; border-radius:26px; overflow:hidden; background:#FAF9F5; display:flex; flex-direction:column; font-size:10.5px; line-height:1.35; color:var(--ink)}
+.mh{display:flex; align-items:center; gap:7px; padding:26px 10px 8px; border-bottom:1px solid var(--line); background:#fff}
+.mav{width:22px; height:22px; border-radius:50%; background:linear-gradient(140deg,#F6C2A4,#E0622A); color:#fff; font-weight:700; font-size:8.5px; display:grid; place-items:center; flex:none}
+.mh b{display:block; font-size:10.5px} .mh small{font-size:8.5px; color:var(--muted)}
+.mbar{height:5px; background:#EFECE4} .mbar i{display:block; height:100%; width:30%; background:linear-gradient(90deg,#1E8A5A,#E8B04A); animation:mood 6s ease-in-out infinite alternate}
+@keyframes mood{0%{width:82%; background:linear-gradient(90deg,#1E8A5A,#E8B04A,#E0622A)} 100%{width:24%}}
+.ml{flex:1; padding:12px 9px; display:flex; flex-direction:column; gap:6px; justify-content:flex-start}
+.mb{max-width:84%; padding:6px 8px; border-radius:10px}
+.mb.c{background:#F0EEE7; align-self:flex-start; border-bottom-left-radius:3px}
+.mb.a{background:var(--ink); color:#fff; align-self:flex-end; border-bottom-right-radius:3px}
+.mb.g{background:#E3F3EA; color:var(--green); font-weight:700; align-self:center; font-size:9px}
+.mi{margin:8px; border:1px solid var(--line); border-radius:9px; padding:7px 8px; color:var(--muted); background:#fff; font-size:9.5px}
+.ptext .tag{display:inline-block; font-size:13px; font-weight:700; color:var(--orange); margin-bottom:12px}
+.ptext h3{font-size:clamp(30px,3.6vw,46px); margin-bottom:14px}
+.ptext p{color:var(--soft); margin:0 0 18px; max-width:50ch}
+.meta{display:flex; flex-wrap:wrap; gap:8px; margin-bottom:24px}
+.meta span{font-size:13px; font-weight:600; padding:6px 11px; border-radius:999px; background:var(--card); border:1px solid var(--line)}
+.pacts{display:flex; flex-wrap:wrap; gap:12px; align-items:center}
+.ghost{font-weight:700; text-decoration:none; border-bottom:2px solid var(--orange); padding-bottom:2px}
+.ghost:hover{color:var(--orange)}
+</style>
+<section class="sec" id="work">
+  <div class="wrap">
+    <div class="shead reveal">
+      <h2>Selected <em>work</em></h2>
+      <p>Self-initiated projects, built the way I'd build them for a client: a real audience, a real behaviour to change, and room to practise it. Client work is under NDA and summarised further down.</p>
+    </div>
+
+    <article class="proj reveal">
+      <a class="pv" href="#flight-cancelled" style="background:#E0622A" aria-label="Read the Flight cancelled case study">
+        <div class="phone"><div class="scr2">
+          <div class="mh"><div class="mav">MS</div><div><b>Meera Shah</b><small>AU117 to London · cancelled</small></div></div>
+          <div class="mbar"><i></i></div>
+          <div class="ml">
+            <div class="mb c">Fifty minutes in that line and nobody has told me anything!</div>
+            <div class="mb a">I'm so sorry. I'll handle this myself until you're sorted.</div>
+            <div class="mb g">&#10003; You took ownership</div>
+            <div class="mb c">It's my sister's wedding tomorrow.</div>
+            <div class="mb a">A Dubai flight leaves at 11:55 and lands 7:30. Shall I hold a seat?</div>
+          </div>
+          <div class="mi">Type what you'd say to Meera…</div>
+        </div></div>
+      </a>
+      <div class="ptext">
+        <span class="tag">AI role-play simulation · Customer service</span>
+        <h3>Flight cancelled</h3>
+        <p>An AI customer who reacts to every word you type. New desk agents practise calming a passenger whose flight to her sister's wedding has just been cancelled, with live coaching on each reply and an AI debrief at the end.</p>
+        <div class="meta"><span>Concept, design and build</span><span>Claude API</span><span>5 minutes</span><span>Mobile-first</span></div>
+        <div class="pacts"><a class="btn dark" href="#flight-cancelled">Read the case study <span class="ar">&rarr;</span></a><a class="ghost" href="https://claude.ai/artifact/FsfPuiyMcb7itqgNfMYYbK" target="_blank" rel="noopener">Play it &#8599;</a></div>
+      </div>
+    </article>
+
+    <article class="proj reveal">
+      <a class="pv" href="#going-home" style="background:#16181D" aria-label="Read the I need to go home case study">
+        <div class="phone"><div class="scr2" style="background:#F4F1EA">
+          <svg viewBox="0 0 200 170" style="width:100%; margin-top:22px">
+            <rect width="200" height="170" fill="#EFE6D6"/>
+            <rect x="112" y="22" width="62" height="130" rx="3" fill="#C9A77E"/><rect x="118" y="28" width="50" height="118" rx="2" fill="#B8936A"/><circle cx="160" cy="92" r="3.2" fill="#6B4E2E"/>
+            <rect x="0" y="150" width="200" height="20" fill="#D8C7AC"/>
+            <circle cx="70" cy="64" r="15" fill="#F1C9A5"/><path d="M55 60 C 55 42, 86 42, 85 62 C 82 52, 60 52, 55 60Z" fill="#E8E4DC"/>
+            <path d="M48 150 C 48 100, 52 82, 70 82 C 88 82, 92 100, 92 150Z" fill="#7C5C8A"/>
+            <path d="M63 70 q7 4 14 0" stroke="#7A4A35" stroke-width="2" fill="none" stroke-linecap="round"/>
+          </svg>
+          <div style="padding:8px 10px 0"><div style="font-size:8.5px; color:var(--muted); font-weight:700">MARGARET FEELS</div><div class="mbar" style="border-radius:4px; margin-top:4px"><i style="animation-direction:alternate-reverse"></i></div></div>
+          <div style="padding:8px 10px 10px; display:grid; gap:5px; margin-top:auto">
+            <div class="mi" style="margin:0">"You can't go out, it's night."</div>
+            <div class="mi" style="margin:0; border-color:var(--blue); color:var(--ink)">"You're worried about getting home. Tell me about home?"</div>
+            <div class="mi" style="margin:0">"Your son is coming soon."</div>
+          </div>
+        </div></div>
+      </a>
+      <div class="ptext">
+        <span class="tag">Branching scenario · Elder care</span>
+        <h3>&ldquo;I need to go home&rdquo;</h3>
+        <p>Margaret, who lives with dementia, is at the front door in her coat. Caregivers choose what to say and watch her feelings change. Realistic mistakes, recovery paths and three endings teach a simple model: acknowledge, ask, redirect.</p>
+        <div class="meta"><span>Concept, writing and build</span><span>Branching logic</span><span>5 minutes</span><span>Mobile-first</span></div>
+        <div class="pacts"><a class="btn dark" href="#going-home">Read the case study <span class="ar">&rarr;</span></a><a class="ghost" href="https://claude.ai/artifact/QcBth6FDHHGfAbfSguMQ9a" target="_blank" rel="noopener">Play it &#8599;</a></div>
+      </div>
+    </article>
+
+    <article class="proj reveal">
+      <a class="pv" href="https://claude.ai/artifact/CPi7ygQehCQamF7pGSqump" target="_blank" rel="noopener" style="background:#2340C9" aria-label="Open The child at the window course">
+        <div class="phone"><div class="scr2" style="background:#FDFBF4">
+          <div style="padding:26px 10px 6px; display:flex; gap:4px">
+            <i style="flex:1; height:4px; border-radius:4px; background:#2340C9"></i><i style="flex:1; height:4px; border-radius:4px; background:#2340C9"></i><i style="flex:1; height:4px; border-radius:4px; background:#2340C9"></i><i style="flex:1; height:4px; border-radius:4px; background:#E5E2DA"></i><i style="flex:1; height:4px; border-radius:4px; background:#E5E2DA"></i>
+          </div>
+          <svg viewBox="0 0 200 130" style="width:100%">
+            <rect x="14" y="10" width="172" height="104" rx="18" fill="#AFC2FF" stroke="#1B3A6B" stroke-width="5"/>
+            <circle cx="152" cy="38" r="12" fill="#FFC93C"/>
+            <path d="M16 96 C 60 70, 100 86, 140 74 C 165 66, 180 74, 184 78 L184 112 L16 112Z" fill="#6F8BEA"/>
+            <circle cx="70" cy="70" r="13" fill="#1B3A6B"/><path d="M48 112 C 48 88, 92 88, 92 112Z" fill="#1B3A6B"/>
+          </svg>
+          <div style="padding:8px 12px"><div style="font-family:var(--disp); font-weight:600; font-size:13px; line-height:1.15">Arjun keeps staring out of the window. What do you do?</div></div>
+          <div style="padding:0 10px 12px; display:grid; gap:5px; margin-top:auto">
+            <div class="mi" style="margin:0">Call him back to the lesson</div>
+            <div class="mi" style="margin:0; border-color:var(--blue); color:var(--ink)">Ask what he's looking at</div>
+          </div>
+        </div></div>
+      </a>
+      <div class="ptext">
+        <span class="tag">5-minute micro-course · Teacher development</span>
+        <h3>The child at the window</h3>
+        <p>A micro-course for primary teachers built on ideas from <em>Totto-chan</em>. Learners make a snap judgement about a "difficult" child, meet the headmaster who changed her school life, then practise three of his ideas on everyday classroom moments.</p>
+        <div class="meta"><span>Concept, writing and build</span><span>Micro-learning</span><span>5 minutes</span><span>Mobile-first</span></div>
+        <div class="pacts"><a class="btn dark" href="https://claude.ai/artifact/CPi7ygQehCQamF7pGSqump" target="_blank" rel="noopener">Take the course <span class="ar">&#8599;</span></a></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- CLIENT WORK -->
+<style>
+.nda{background:var(--card); border:1px solid var(--line); border-radius:28px; padding:clamp(24px,4vw,48px); margin-top:clamp(50px,7vw,90px)}
+.nda h2{font-size:clamp(28px,3.6vw,42px); font-weight:500; margin-bottom:8px}
+.nda > p{color:var(--muted); margin:0 0 22px; max-width:60ch}
+.rows{display:grid}
+.row{display:grid; grid-template-columns:1.2fr 1fr .9fr; gap:16px; padding:18px 0; border-top:1px solid var(--line); align-items:baseline; transition:padding .3s var(--ease)}
+.row:hover{padding-left:10px}
+.row b{font-family:var(--disp); font-weight:600; font-size:20px; line-height:1.2}
+.row span{color:var(--soft); font-size:15.5px}
+.row em{font-style:normal; font-size:13.5px; font-weight:700; color:var(--blue); text-align:right}
+@media (max-width:760px){.row{grid-template-columns:1fr} .row em{text-align:left}}
+</style>
+<div class="wrap">
+  <section class="nda reveal">
+    <h2>Client work, under NDA</h2>
+    <p>Most of what I've built belongs to the companies I built it for, so here's what it was instead of what it looked like. Happy to walk through any of it on a call.</p>
+    <div class="rows">
+      <div class="row"><b>Customer service programme</b><span>Classroom training and facilitator guide for a wealth-management company</span><em>Instructor-led</em></div>
+      <div class="row"><b>Mindset series</b><span>Growth mindset, entrepreneurial mindset, creative problem solving: full courses and micro-learning nuggets for several client companies</span><em>E-learning · 15+ courses</em></div>
+      <div class="row"><b>Business acumen</b><span>Turning a slippery, abstract topic into short, applied lessons for non-finance staff</span><em>E-learning</em></div>
+      <div class="row"><b>Time management and prioritisation</b><span>Instructor-led programme with facilitator guides</span><em>Instructor-led</em></div>
+      <div class="row"><b>In-house learning management system</b><span>Designed and built a full LMS with AI-assisted development to replace a costly vendor platform. Live today.</span><em>Product · Build</em></div>
+    </div>
+  </section>
+</div>
+
+<!-- APPROACH -->
+<style>
+.steps{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px; position:relative}
+@media (max-width:900px){.steps{grid-template-columns:1fr 1fr}} @media (max-width:560px){.steps{grid-template-columns:1fr}}
+.step{background:var(--card); border:1px solid var(--line); border-radius:22px; padding:24px 22px 26px; position:relative; transition:transform .4s var(--ease), box-shadow .4s}
+.step:hover{transform:translateY(-6px); box-shadow:0 24px 40px -28px rgba(22,24,29,.5)}
+.step .ic{width:46px; height:46px; border-radius:14px; display:grid; place-items:center; margin-bottom:18px}
+.step h3{font-size:24px; margin-bottom:10px}
+.step p{margin:0; color:var(--soft); font-size:15.5px}
+.step small{display:block; margin-top:14px; font-family:var(--hand); font-size:21px; color:var(--blue); line-height:1.2}
+</style>
+<section class="sec" id="approach">
+  <div class="wrap">
+    <div class="shead reveal"><h2>How I <em>work</em></h2><p>Every project starts with one question: what should people do differently afterwards, and how will we know?</p></div>
+    <div class="steps">
+      <div class="step reveal"><div class="ic" style="background:var(--orange-l)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0622A" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></svg></div><h3>Find the behaviour</h3><p>Before any content, I pin down the moment that goes wrong on the job, and why. Often it isn't a knowledge problem at all.</p><small>is it really a training problem?</small></div>
+      <div class="step reveal"><div class="ic" style="background:var(--blue-l)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2340C9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v12M6 15a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 9c0 6-12 3-12 6"/></svg></div><h3>Design the practice</h3><p>People learn hard conversations by having them. I build realistic decisions, believable consequences and feedback that lands in the moment.</p><small>practice over presentation</small></div>
+      <div class="step reveal"><div class="ic" style="background:#EEF6F1"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1E8A5A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg></div><h3>Build it, often with AI</h3><p>I prototype fast and build end to end, from storyboard to working module, using Claude, Storyline, Rise and my own code when a tool falls short.</p><small>working prototype by week one</small></div>
+      <div class="step reveal"><div class="ic" style="background:#F1EEF8"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6A4FB3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M6 16v-5M11 16V8M16 16v-3M21 16V5"/></svg></div><h3>Measure what changed</h3><p>Completion isn't the goal. I agree up front what we'll watch on the job (complaints, escalations, errors) and check it afterwards.</p><small>did anything actually change?</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- POV BAND -->
+<style>
+.pov{background:var(--ink); color:#F6F4EC; margin-top:clamp(70px,10vw,130px); padding:clamp(60px,9vw,120px) 0; position:relative; overflow:hidden}
+.pov blockquote{margin:0; font-family:var(--disp); font-weight:500; font-size:clamp(34px,5.4vw,72px); line-height:1.05; letter-spacing:-.02em; max-width:18ch}
+.pov blockquote em{color:#FF9B6E}
+.pov p{max-width:56ch; color:#C9C7BF; font-size:18px; margin:28px 0 0}
+.pov .bigstar{position:absolute; right:-40px; top:50%; width:clamp(160px,24vw,320px); transform:translateY(-50%); opacity:.9; animation:spin 30s linear infinite}
+</style>
+<section class="pov">
+  <svg class="bigstar" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0 C 52 38, 62 48, 100 50 C 62 52, 52 62, 50 100 C 48 62, 38 52, 0 50 C 38 48, 48 38, 50 0Z" fill="#E0622A"/></svg>
+  <div class="wrap">
+    <blockquote class="reveal">Most training problems aren't <em>training</em> problems.</blockquote>
+    <p class="reveal">My psychology background taught me to look at the system before the slide deck: unclear expectations, missing feedback, tools that fight people, incentives that reward the wrong thing. When training is the answer, it should feel like the job, not like a lecture about it.</p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<style>
+.about{display:grid; grid-template-columns:.9fr 1.1fr; gap:clamp(24px,5vw,70px); align-items:start}
+@media (max-width:860px){.about{grid-template-columns:1fr}}
+.about h2{font-size:clamp(36px,5vw,60px); font-weight:500}
+.about h2 em{font-style:italic; color:var(--blue)}
+.about .txt p{margin:0 0 16px; color:var(--soft)}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:22px}
+.chips span{font-size:14px; font-weight:600; padding:8px 13px; border-radius:999px; background:var(--card); border:1px solid var(--line); transition:background .2s, color .2s}
+.chips span:hover{background:var(--ink); color:#fff}
+.facts{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:26px}
+.facts div{background:var(--card); border:1px solid var(--line); border-radius:18px; padding:16px 18px}
+.facts b{display:block; font-family:var(--disp); font-weight:600; font-size:19px; margin-bottom:2px}
+.facts span{font-size:14.5px; color:var(--muted)}
+</style>
+<section class="sec" id="about">
+  <div class="wrap about">
+    <h2 class="reveal">A psychologist who <em>builds</em>.</h2>
+    <div class="txt reveal">
+      <p>I started in HR, running people operations across five veterinary hospitals, which is where I learned how training actually lands with busy, stretched teams. I moved into learning and development, where I've designed 15+ e-learning courses and micro-learning series and built classroom programmes with facilitator guides for client companies.</p>
+      <p>When our vendor LMS cost more than it was worth, I designed and built a replacement myself with AI-assisted development. It's live today. I like owning the whole problem, from the learning design to the product it runs on.</p>
+      <div class="chips"><span>Articulate Storyline</span><span>Rise</span><span>Claude &amp; Claude Code</span><span>Cloudflare</span><span>HeyGen</span><span>ElevenLabs</span><span>Canva</span><span>Storyboarding</span><span>Needs analysis</span><span>Facilitator guides</span></div>
+      <div class="facts">
+        <div><b>MA, Industrial Psychology</b><span>Behaviour, motivation, assessment</span></div>
+        <div><b>English · Hindi · Gujarati</b><span>Designs for multilingual teams</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<style>
+.contact{padding:clamp(80px,11vw,150px) 0 40px}
+.contact h2{font-size:clamp(44px,8vw,112px); font-weight:500; line-height:.98; letter-spacing:-.03em; max-width:12ch}
+.contact h2 em{font-style:italic; color:var(--orange)}
+.mail{display:inline-block; margin-top:34px; font-family:var(--disp); font-weight:500; font-size:clamp(22px,3.4vw,40px); text-decoration:none; border-bottom:3px solid var(--blue); padding-bottom:4px; transition:color .2s; word-break:break-all}
+.mail:hover{color:var(--blue)}
+.clinks{display:flex; flex-wrap:wrap; gap:12px; margin-top:28px}
+footer{display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; border-top:1px solid var(--line); margin-top:70px; padding-top:22px; font-size:14px; color:var(--muted)}
+footer .hand{font-size:21px; color:var(--blue)}
+</style>
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2 class="reveal">Let's build something people <em>actually use.</em></h2>
+    <a class="mail reveal" href="mailto:bhoomikabhayani42@gmail.com">bhoomikabhayani42@gmail.com</a>
+    <div class="clinks reveal">
+      <a class="btn dark" href="https://www.linkedin.com/in/bhoomika-bhayani-70b7171b3" target="_blank" rel="noopener">LinkedIn <span class="ar">&#8599;</span></a>
+      <a class="btn line cvlink" href="cv.pdf" target="_blank" rel="noopener">Download CV</a>
+    </div>
+    <footer><span>Bhoomika Bhayani · Mumbai, India · working with teams in India and abroad</span><span class="hand">designed and built by me, 2026</span></footer>
+  </div>
+</section>
+</div>
+
+<!-- =================== CASE STUDY STYLES =================== -->
+<style>
+.cs-hero{padding:clamp(30px,5vw,60px) 0 0}
+.back{display:inline-flex; gap:8px; align-items:center; font-weight:700; text-decoration:none; font-size:15px; margin-bottom:26px}
+.back:hover{color:var(--orange)}
+.cs-band{border-radius:32px; padding:clamp(28px,5vw,64px); color:#F6F4EC; display:grid; grid-template-columns:1.15fr .85fr; gap:clamp(20px,4vw,50px); align-items:center; overflow:hidden; position:relative}
+@media (max-width:860px){.cs-band{grid-template-columns:1fr}}
+.cs-band .tag{font-weight:700; font-size:14px; opacity:.85}
+.cs-band h1{font-size:clamp(42px,6.6vw,88px); margin:12px 0 18px; font-weight:500; line-height:.98}
+.cs-band .lede{font-size:clamp(17px,1.7vw,20px); max-width:46ch; margin:0 0 26px; opacity:.95}
+.cs-band .btn{border-color:#F6F4EC; color:#F6F4EC}
+.cs-band .btn.fill{background:#F6F4EC; color:var(--ink)}
+.cs-band .btn:hover{background:var(--ink); border-color:var(--ink); color:#fff}
+.cs-band .phone{width:min(70%,270px); margin:0 auto}
+.facts4{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:0; border-bottom:1px solid var(--line); margin-top:30px}
+.facts4 div{padding:18px 18px 22px 0}
+.facts4 small{display:block; font-size:13px; font-weight:700; color:var(--muted); margin-bottom:4px}
+.facts4 span{font-size:15.5px; font-weight:600}
+@media (max-width:760px){.facts4{grid-template-columns:1fr 1fr}}
+.cs-body{display:grid; grid-template-columns:220px minmax(0,1fr); gap:clamp(24px,5vw,70px); padding:clamp(40px,6vw,80px) 0 40px}
+@media (max-width:900px){.cs-body{grid-template-columns:1fr} .toc{display:none}}
+.toc{position:sticky; top:96px; align-self:start; display:grid; gap:4px}
+.toc a{text-decoration:none; font-size:14.5px; font-weight:600; color:var(--muted); padding:7px 0 7px 14px; border-left:2px solid var(--line); transition:color .2s, border-color .2s}
+.toc a.on, .toc a:hover{color:var(--ink); border-color:var(--orange)}
+.cs-sec{padding-bottom:clamp(40px,6vw,70px)}
+.cs-sec > small{display:block; font-family:var(--hand); font-size:24px; color:var(--orange); margin-bottom:4px}
+.cs-sec h2{font-size:clamp(28px,3.6vw,44px); font-weight:500; margin-bottom:18px; max-width:22ch}
+.cs-sec p{color:var(--soft); max-width:66ch; margin:0 0 16px}
+.cs-sec p b{color:var(--ink)}
+.callout{font-family:var(--disp); font-size:clamp(22px,2.6vw,30px); line-height:1.25; border-left:4px solid var(--orange); padding:4px 0 4px 22px; margin:26px 0; max-width:30ch}
+.obj{display:grid; gap:10px; margin:20px 0}
+.obj>div{display:grid; grid-template-columns:auto 1fr; gap:14px; align-items:start; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:16px 18px}
+.obj i{font-style:normal; width:30px; height:30px; border-radius:9px; display:grid; place-items:center; font-weight:700; background:var(--blue-l); color:var(--blue); font-size:14px}
+.obj b{display:block; font-size:16.5px} .obj span{color:var(--muted); font-size:15px}
+.decs{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:20px}
+@media (max-width:700px){.decs{grid-template-columns:1fr}}
+.dec{background:var(--card); border:1px solid var(--line); border-radius:20px; padding:20px 22px}
+.dec h3{font-size:21px; margin-bottom:10px; line-height:1.15}
+.dec p{font-size:15.5px; margin:0 0 10px}
+.dec .no{font-size:14px; color:var(--muted); border-top:1px dashed var(--line); padding-top:10px; margin:0}
+.dec .no b{color:#B4481A}
+.code{background:var(--ink); color:#E9E7DF; border-radius:18px; padding:20px 22px; font:14px/1.65 ui-monospace,Menlo,monospace; white-space:pre-wrap; margin:20px 0; position:relative}
+.code .k{color:#FF9B6E} .code .c{color:#8F95A3}
+.code::before{content:"persona prompt (excerpt)"; position:absolute; top:-11px; left:18px; background:var(--orange); color:#fff; font:700 12px var(--sans); padding:3px 10px; border-radius:999px}
+.rub{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; margin:20px 0}
+@media (max-width:760px){.rub{grid-template-columns:1fr 1fr}}
+.rub div{border-radius:16px; padding:16px; background:var(--card); border:1px solid var(--line)}
+.rub b{display:block; font-family:var(--disp); font-weight:600; font-size:19px; margin-bottom:4px}
+.rub span{font-size:14px; color:var(--muted)}
+.measure{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin:20px 0}
+@media (max-width:760px){.measure{grid-template-columns:1fr}}
+.measure div{border-top:3px solid var(--blue); padding-top:12px}
+.measure small{font-weight:700; font-size:13px; color:var(--blue)}
+.measure b{display:block; font-family:var(--disp); font-weight:600; font-size:20px; margin:4px 0}
+.measure span{font-size:15px; color:var(--soft)}
+.flow{display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:18px 0}
+.flow span{background:var(--card); border:1px solid var(--line); border-radius:999px; padding:8px 14px; font-weight:600; font-size:14.5px}
+.flow i{font-style:normal; color:var(--orange); font-weight:700}
+.next{display:flex; justify-content:space-between; align-items:center; gap:20px; flex-wrap:wrap; border-top:1px solid var(--line); padding:34px 0 70px}
+.next a.n{text-decoration:none}
+.next a.n small{display:block; color:var(--muted); font-weight:700; font-size:14px}
+.next a.n b{font-family:var(--disp); font-weight:600; font-size:clamp(26px,3.4vw,40px)}
+.next a.n:hover b{color:var(--orange)}
+</style>
+
+<!-- =================== CASE: FLIGHT =================== -->
+<div class="view" id="v-flight-cancelled">
+  <div class="wrap cs-hero">
+    <a class="back" href="#work" data-home>&larr; All work</a>
+    <div class="cs-band" style="background:#E0622A">
+      <div>
+        <span class="tag">Case study · AI role-play simulation</span>
+        <h1>Flight cancelled</h1>
+        <p class="lede">How I designed an AI customer that new desk agents can practise on, one who reacts to exactly what they say, not to a menu of three options.</p>
+        <div class="ctas"><a class="btn fill" href="https://claude.ai/artifact/FsfPuiyMcb7itqgNfMYYbK" target="_blank" rel="noopener">Play the simulation &#8599;</a></div>
+      </div>
+      <div class="phone"><div class="scr2">
+        <div class="mh"><div class="mav">MS</div><div><b>Meera Shah</b><small>AU117 to London · cancelled</small></div></div>
+        <div class="mbar"><i></i></div>
+        <div class="ml">
+          <div class="mb c">Fifty minutes in that line and nobody has told me anything!</div>
+          <div class="mb a">Ma'am, cancellations are beyond our control.</div>
+          <div class="mb g" style="background:#FCEBE2; color:#B4481A">&#10007; That sounded like blame</div>
+          <div class="mb a">I'm so sorry. I'll handle this myself until you're sorted.</div>
+          <div class="mb g">&#10003; You took ownership</div>
+        </div>
+        <div class="mi">Type what you'd say to Meera…</div>
+      </div></div>
+    </div>
+    <div class="facts4">
+      <div><small>My role</small><span>Concept, learning design, prompt design, build</span></div>
+      <div><small>Audience</small><span>New airline and airport desk staff</span></div>
+      <div><small>Format</small><span>AI role-play + guided branching mode</span></div>
+      <div><small>Tools</small><span>Claude API, HTML/JS, mobile-first</span></div>
+    </div>
+  </div>
+  <div class="wrap cs-body">
+    <nav class="toc" aria-label="Case study sections">
+      <a href="#fc-problem">The problem</a><a href="#fc-goal">The behaviour</a><a href="#fc-decisions">Key decisions</a><a href="#fc-ai">Designing the AI customer</a><a href="#fc-feedback">Feedback</a><a href="#fc-measure">Measuring it</a><a href="#fc-next">What's next</a>
+    </nav>
+    <div>
+      <section class="cs-sec reveal" id="fc-problem">
+        <small>the problem</small>
+        <h2>Service training teaches the script. The job is everything the script doesn't cover.</h2>
+        <p>New customer-facing staff usually learn service through slides, a script and maybe one awkward classroom role-play with a colleague who isn't really angry. Then their first truly upset customer arrives, and they fall back on what's left: policy, jargon, "please calm down", or sending the person to another counter.</p>
+        <p>I've built customer service training before, as a classroom programme for a wealth-management company. The hardest part to design was always practice that felt real. A branching scenario helps, but three pre-written choices let learners recognise the right answer instead of having to <b>produce</b> it, and producing it under pressure is the actual skill.</p>
+        <p class="callout">Could learners practise the real thing: finding their own words, with a customer who reacts to them?</p>
+      </section>
+
+      <section class="cs-sec reveal" id="fc-goal">
+        <small>the behaviour</small>
+        <h2>Four things a good agent does in the first two minutes.</h2>
+        <p>I didn't write a single objective until I'd defined the behaviour. My psychology training pushes me to describe what someone <b>does</b>, in terms you could observe and score:</p>
+        <div class="obj">
+          <div><i>1</i><div><b>Acknowledge before solving</b><span>Names the customer's situation and feelings before any explanation or policy.</span></div></div>
+          <div><i>2</i><div><b>Take personal ownership</b><span>"I'll handle this" instead of blame, hand-offs or "the system".</span></div></div>
+          <div><i>3</i><div><b>Offer real options</b><span>Concrete choices with times and trade-offs, not "we'll try our best".</span></div></div>
+          <div><i>4</i><div><b>Close with clarity</b><span>Gate, time, next step, plain words. The customer leaves knowing exactly what happens now.</span></div></div>
+        </div>
+        <p>These became the rubric for the whole experience: the live coaching, the debrief scores and the AI's own instructions all use the same four.</p>
+      </section>
+
+      <section class="cs-sec reveal" id="fc-decisions">
+        <small>key decisions</small>
+        <h2>Small design choices that make the practice feel real.</h2>
+        <div class="decs">
+          <div class="dec"><h3>Free text, not multiple choice</h3><p>Typing your own reply forces recall and phrasing, the part that breaks down under pressure.</p><p class="no"><b>Rejected:</b> a purely branching design. Great for consistency, but learners pick the "obviously nice" option.</p></div>
+          <div class="dec"><h3>A customer with something real at stake</h3><p>A sister's wedding, a dying phone, fifty minutes in a queue. Stakes make empathy necessary instead of decorative.</p><p class="no"><b>Rejected:</b> a generic "upset customer". Nobody practises well on a cardboard cut-out.</p></div>
+          <div class="dec"><h3>A visible toolkit</h3><p>Learners see exactly what they can offer (the Dubai reroute, hotel, vouchers), so the test is how they offer it, not guessing policy.</p><p class="no"><b>Rejected:</b> hidden options. That turns practice into a quiz about airline rules.</p></div>
+          <div class="dec"><h3>A guided mode for everyone else</h3><p>A branching version with the same customer and rubric, for learners without AI access and for consistent assessment.</p><p class="no"><b>Rejected:</b> AI-only. A training tool can't depend on every learner having access.</p></div>
+        </div>
+      </section>
+
+      <section class="cs-sec reveal" id="fc-ai">
+        <small>designing the AI customer</small>
+        <h2>The hard part wasn't the AI. It was making her behave like a person.</h2>
+        <p>An AI customer fails in predictable ways: too easy to calm, too hostile to ever calm, or easy to game by saying "I'm sorry" five times. I wrote Meera as a full persona brief with three layers:</p>
+        <div class="flow"><span>Who she is and what's at stake</span><i>+</i><span>What the agent can offer (she doesn't know)</span><i>+</i><span>What softens her, and what makes it worse</span></div>
+        <div class="code"><span class="c">// Personality</span>
+Angry but fair. She <span class="k">softens</span> when the agent acknowledges
+her, takes personal ownership, explains plainly and offers
+concrete options with times.
+She gets <span class="k">angrier</span> at scripted lines, blame, jargon,
+'policy' talk, vague promises, or being sent to another counter.
+
+<span class="c">// Mood: 0–100. Move it by how the agent's LAST message lands.</span>
+Return JSON: { reply, mood, signal, done }</div>
+        <p>Every reply returns structured data, not just text: her words, her new mood, and which behaviour the agent's message showed. That's what drives the gauge and the coaching, so the feedback is tied to the rubric rather than to the AI's opinion of the moment.</p>
+        <p><b>Guardrails:</b> mood moves by bounded amounts per turn, so one magic phrase can't fix everything; the conversation ends after six replies; and if the AI isn't available, the page switches to the guided version instead of failing.</p>
+      </section>
+
+      <section class="cs-sec reveal" id="fc-feedback">
+        <small>feedback</small>
+        <h2>Feedback in the moment, the way a real face gives it.</h2>
+        <p>In real life you don't get a score, you get a reaction. So the main feedback is Meera herself, plus a mood gauge that swings with every reply and a short coaching note: "✓ you took ownership" or "✗ that sounded like blame".</p>
+        <p>The debrief comes at the end, once the pressure is off. It scores the four behaviours out of five, quotes the learner's <b>own best line</b> back to them, and rewrites their <b>weakest line</b> as a model answer. Seeing your own words improved teaches more than any generic example.</p>
+        <div class="rub"><div><b>Acknowledge</b><span>named her feelings</span></div><div><b>Ownership</b><span>no blame, no hand-off</span></div><div><b>Options</b><span>real choices, real times</span></div><div><b>Clarity</b><span>plain words, next steps</span></div></div>
+      </section>
+
+      <section class="cs-sec reveal" id="fc-measure">
+        <small>measuring it</small>
+        <h2>What I'd measure if an airline rolled this out.</h2>
+        <p>Completion rates prove nothing here. I'd agree three measures with the client before launch:</p>
+        <div class="measure">
+          <div><small>In practice</small><b>Rubric scores over attempts</b><span>Do scores on all four behaviours rise between a learner's first and third run?</span></div>
+          <div><small>On the job</small><b>Escalations and complaints</b><span>Do "asked for a manager" escalations and written complaints drop for trained agents?</span></div>
+          <div><small>From customers</small><b>Disruption-day CSAT</b><span>Do satisfaction scores on cancellation days improve versus untrained teams?</span></div>
+        </div>
+      </section>
+
+      <section class="cs-sec reveal" id="fc-next">
+        <small>what's next</small>
+        <h2>Test it with real desk staff, then widen the cast.</h2>
+        <p>The next step is a round of testing with working customer-service staff: watching where they hesitate, whether Meera feels believable to them, and whether the debrief changes what they say on a second run. After that: more customers with different temperaments (the quiet one who's about to cry, the one who wants a refund, not a solution), and versions for hotels, banks and contact centres, where the same four behaviours apply.</p>
+      </section>
+    </div>
+  </div>
+  <div class="wrap next">
+    <a class="back" href="#work" data-home style="margin:0">&larr; All work</a>
+    <a class="n" href="#going-home"><small>Next case study</small><b>&ldquo;I need to go home&rdquo; &rarr;</b></a>
+  </div>
+</div>
+
+<!-- =================== CASE: GOING HOME =================== -->
+<div class="view" id="v-going-home">
+  <div class="wrap cs-hero">
+    <a class="back" href="#work" data-home>&larr; All work</a>
+    <div class="cs-band" style="background:#16181D">
+      <div>
+        <span class="tag" style="color:#FF9B6E">Case study · Branching scenario</span>
+        <h1>&ldquo;I need to go home&rdquo;</h1>
+        <p class="lede">How I turned a dementia-care best practice into five minutes of practice where caregivers feel the cost of the wrong words, and how to recover from them.</p>
+        <div class="ctas"><a class="btn fill" href="https://claude.ai/artifact/QcBth6FDHHGfAbfSguMQ9a" target="_blank" rel="noopener">Play the scenario &#8599;</a></div>
+      </div>
+      <div class="phone"><div class="scr2" style="background:#F4F1EA">
+        <svg viewBox="0 0 200 170" style="width:100%; margin-top:22px">
+          <rect width="200" height="170" fill="#EFE6D6"/>
+          <rect x="112" y="22" width="62" height="130" rx="3" fill="#C9A77E"/><rect x="118" y="28" width="50" height="118" rx="2" fill="#B8936A"/><circle cx="160" cy="92" r="3.2" fill="#6B4E2E"/>
+          <rect x="0" y="150" width="200" height="20" fill="#D8C7AC"/>
+          <circle cx="70" cy="64" r="15" fill="#F1C9A5"/><path d="M55 60 C 55 42, 86 42, 85 62 C 82 52, 60 52, 55 60Z" fill="#E8E4DC"/>
+          <path d="M48 150 C 48 100, 52 82, 70 82 C 88 82, 92 100, 92 150Z" fill="#7C5C8A"/>
+          <path d="M63 72 q7 -4 14 0" stroke="#7A4A35" stroke-width="2" fill="none" stroke-linecap="round"/>
+        </svg>
+        <div style="padding:8px 10px 0"><div style="font-size:8.5px; color:var(--muted); font-weight:700">MARGARET FEELS</div><div class="mbar" style="border-radius:4px; margin-top:4px"><i></i></div></div>
+        <div style="padding:8px 10px 10px; display:grid; gap:5px; margin-top:auto">
+          <div class="mi" style="margin:0">"You live here now, Margaret."</div>
+          <div class="mi" style="margin:0; border-color:var(--blue); color:var(--ink)">"You want to go home. Tell me about it?"</div>
+        </div>
+      </div></div>
+    </div>
+    <div class="facts4">
+      <div><small>My role</small><span>Concept, scenario writing, learning design, build</span></div>
+      <div><small>Audience</small><span>New caregivers in home care and senior living</span></div>
+      <div><small>Format</small><span>Branching scenario, three endings, knowledge check</span></div>
+      <div><small>Tools</small><span>HTML/JS, SVG illustration, mobile-first</span></div>
+    </div>
+  </div>
+  <div class="wrap cs-body">
+    <nav class="toc" aria-label="Case study sections">
+      <a href="#gh-problem">The problem</a><a href="#gh-goal">The behaviour</a><a href="#gh-decisions">Key decisions</a><a href="#gh-structure">Structure</a><a href="#gh-measure">Measuring it</a><a href="#gh-next">What's next</a>
+    </nav>
+    <div>
+      <section class="cs-sec reveal" id="gh-problem">
+        <small>the problem</small>
+        <h2>The instinctive response is the wrong one.</h2>
+        <p>A resident living with dementia stands at the door in her coat, saying she needs to go home. It's one of the most common and most stressful moments in elder care, and the natural response makes it worse: correcting her ("you live here now"), arguing, or blocking the door. Each one tells a frightened person that her reality is wrong.</p>
+        <p>Most dementia training covers this as a principle: "validate, don't correct". Caregivers can repeat the principle and still freeze in the moment, because <b>knowing the rule and saying the right words to a distressed person are different skills.</b></p>
+        <p class="callout">The aim: make the cost of the wrong words visible, and let caregivers practise recovering from them.</p>
+      </section>
+
+      <section class="cs-sec reveal" id="gh-goal">
+        <small>the behaviour</small>
+        <h2>One simple model, practised until it's the first thing you reach for.</h2>
+        <div class="obj">
+          <div><i>1</i><div><b>Acknowledge</b><span>Respond to the feeling, not the facts: "You want to go home."</span></div></div>
+          <div><i>2</i><div><b>Ask</b><span>Invite her to talk about home. The wish usually carries a need: safety, family, purpose.</span></div></div>
+          <div><i>3</i><div><b>Redirect</b><span>Move gently towards something that meets that need, without lying or forcing.</span></div></div>
+        </div>
+        <p>I kept it to three steps on purpose. Under stress people remember short models, and every choice in the scenario maps onto one of them.</p>
+      </section>
+
+      <section class="cs-sec reveal" id="gh-decisions">
+        <small>key decisions</small>
+        <h2>Designed to show feelings, not points.</h2>
+        <div class="decs">
+          <div class="dec"><h3>A face, not a score</h3><p>Margaret's expression and a "Margaret feels" meter change with each choice. Caregivers read people, not numbers, so the feedback should look like a person.</p><p class="no"><b>Rejected:</b> points per answer. It turns care into a game you can win.</p></div>
+          <div class="dec"><h3>Mistakes worth making</h3><p>The wrong options are the ones real caregivers choose, because they sound reasonable: correcting, reassuring with facts, rushing.</p><p class="no"><b>Rejected:</b> obviously rude distractors. Nobody learns from refusing to shout.</p></div>
+          <div class="dec"><h3>Recovery paths</h3><p>A bad first move doesn't end the scenario. Learners can recover, which is what actually happens on shift and builds confidence instead of shame.</p><p class="no"><b>Rejected:</b> instant fail states. They teach fear, not skill.</p></div>
+          <div class="dec"><h3>The takeaway comes last</h3><p>The model (acknowledge, ask, redirect) is revealed only after an ending, so learners experience it first and name it second.</p><p class="no"><b>Rejected:</b> teaching the model up front. It turns the scenario into a test of reading.</p></div>
+        </div>
+      </section>
+
+      <section class="cs-sec reveal" id="gh-structure">
+        <small>structure</small>
+        <h2>Short enough for a shift break, with three ways it can end.</h2>
+        <div class="flow"><span>Margaret at the door</span><i>&rarr;</i><span>First response</span><i>&rarr;</i><span>Escalation or connection</span><i>&rarr;</i><span>Recover or redirect</span><i>&rarr;</i><span>One of three endings</span><i>&rarr;</i><span>Transfer question: a new resident</span></div>
+        <p>The final question moves to a different resident, Mr. Thomas, so learners have to apply the model to someone new rather than remember the right answers for Margaret. That's a small check on whether the skill transfers.</p>
+      </section>
+
+      <section class="cs-sec reveal" id="gh-measure">
+        <small>measuring it</small>
+        <h2>What I'd measure in a care setting.</h2>
+        <div class="measure">
+          <div><small>In practice</small><b>Transfer question accuracy</b><span>Can caregivers apply the model to a resident they haven't seen?</span></div>
+          <div><small>On shift</small><b>Exit-seeking incidents</b><span>Fewer escalations and restraint-adjacent moments at the door.</span></div>
+          <div><small>From supervisors</small><b>Observed responses</b><span>Spot-checks of the first words caregivers use with distressed residents.</span></div>
+        </div>
+      </section>
+
+      <section class="cs-sec reveal" id="gh-next">
+        <small>what's next</small>
+        <h2>Test it with caregivers, then add a voice.</h2>
+        <p>Next: play-testing with working caregivers to check the mistakes feel real and the endings feel fair; a short audio version so Margaret's voice carries the emotion; and Hindi and Gujarati versions for Indian care teams, since the people doing this work often aren't the ones fluent in English training content.</p>
+      </section>
+    </div>
+  </div>
+  <div class="wrap next">
+    <a class="back" href="#work" data-home style="margin:0">&larr; All work</a>
+    <a class="n" href="#flight-cancelled"><small>Next case study</small><b>Flight cancelled &rarr;</b></a>
+  </div>
+</div>
+</main>
+
+<!-- CURSOR STYLES -->
+<style>
+html.cc, html.cc a, html.cc button{cursor:none}
+.cc-dot,.cc-ring{position:fixed; left:0; top:0; pointer-events:none; z-index:9999; border-radius:50%; opacity:0; transition:opacity .3s}
+html.cc-on .cc-dot, html.cc-on .cc-ring{opacity:1}
+.cc-dot{width:8px; height:8px; margin:-4px 0 0 -4px; background:var(--orange)}
+.cc-ring{width:38px; height:38px; margin:-19px 0 0 -19px; border:1.5px solid var(--ink); display:grid; place-items:center; font:700 12px var(--sans); color:#fff; transition:opacity .3s, width .35s var(--ease), height .35s var(--ease), margin .35s var(--ease), background .3s, border-color .3s}
+.cc-ring span{opacity:0; transition:opacity .2s}
+.cc-ring.link{width:58px; height:58px; margin:-29px 0 0 -29px; border-color:var(--blue); background:rgba(35,64,201,.08)}
+.cc-ring.card{width:92px; height:92px; margin:-46px 0 0 -46px; background:var(--ink); border-color:var(--ink)}
+.cc-ring.card span{opacity:1}
+.cc-ring.press{width:26px; height:26px; margin:-13px 0 0 -13px}
+html.cc-hide .cc-dot{opacity:0}
+.cc-spark{position:fixed; pointer-events:none; z-index:9998; color:var(--orange); font-size:14px; line-height:1; animation:spark .7s ease-out forwards}
+@keyframes spark{from{opacity:1; transform:translate(-50%,-50%) scale(.6)} to{opacity:0; transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(1.1) rotate(90deg)}}
+</style>
+
+<script>
+{
+  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const $ = s => document.querySelector(s), $$ = s => Array.from(document.querySelectorAll(s));
+  const CASES = ['flight-cancelled', 'going-home'];
+
+  /* ---------- routing (hash views) ---------- */
+  const show = (id, scrollTarget) => {
+    $$('.view').forEach(v => v.classList.toggle('on', v.id === 'v-' + id));
+    if (scrollTarget) {
+      const el = document.getElementById(scrollTarget);
+      if (el) { setTimeout(() => el.scrollIntoView({behavior: RM ? 'auto' : 'smooth'}), 30); return; }
+    }
+    window.scrollTo(0, 0);
+  };
+  const route = () => {
+    const h = decodeURIComponent(location.hash.slice(1));
+    if (CASES.includes(h)) { show(h); document.title = (h === 'flight-cancelled' ? 'Flight cancelled' : 'I need to go home') + ' — Bhoomika Bhayani'; }
+    else if (h.startsWith('fc-') || h.startsWith('gh-')) { const v = h.startsWith('fc-') ? 'flight-cancelled' : 'going-home'; if (!$('#v-' + v).classList.contains('on')) show(v); const el = document.getElementById(h); if (el) el.scrollIntoView({behavior: RM ? 'auto' : 'smooth'}); }
+    else { const wasHome = $('#v-home').classList.contains('on'); if (!wasHome) show('home', h || null); else if (h) { const el = document.getElementById(h); if (el) el.scrollIntoView({behavior: RM ? 'auto' : 'smooth'}); } document.title = 'Bhoomika Bhayani — Portfolio'; }
+    observeReveals();
+  };
+  addEventListener('hashchange', route);
+
+  /* ---------- reveal on scroll ---------- */
+  let io;
+  function observeReveals() {
+    if (!('IntersectionObserver' in window) || RM) { $$('.reveal').forEach(e => e.classList.add('in')); return; }
+    if (!io) io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: .12, rootMargin: '0px 0px -40px 0px'});
+    $$('.view.on .reveal:not(.in)').forEach((e, i) => { e.style.transitionDelay = (e.parentElement.classList.contains('steps') ? (Array.from(e.parentElement.children).indexOf(e) * 0.1) : 0) + 's'; io.observe(e); });
+  }
+
+  /* ---------- header + progress ---------- */
+  const hdr = $('#hdr'), prog = $('#prog');
+  const onScroll = () => { const d = document.documentElement, max = d.scrollHeight - d.clientHeight; prog.style.width = (max > 0 ? d.scrollTop / max * 100 : 0) + '%'; hdr.classList.toggle('sc', d.scrollTop > 10); };
+  addEventListener('scroll', onScroll, {passive: true});
+
+  /* ---------- kinetic headline ---------- */
+  if (!RM) {
+    let n = 0;
+    $$('#h1 .w').forEach(w => {
+      const svg = w.querySelector('svg');
+      const words = (svg ? w.firstChild.textContent : w.textContent).trim().split(/\s+/);
+      const isEm = !!w.querySelector('em');
+      const frag = document.createDocumentFragment();
+      words.forEach((t, i) => {
+        const o = document.createElement('span'); o.className = 'kw';
+        const s = document.createElement(isEm ? 'em' : 'span'); s.textContent = t; s.style.animationDelay = (0.1 + n++ * 0.06) + 's';
+        if (isEm) s.style.display = 'inline-block';
+        o.appendChild(s); frag.appendChild(o); if (i < words.length - 1) frag.appendChild(document.createTextNode(' '));
+      });
+      w.textContent = ''; w.appendChild(frag); if (svg) w.appendChild(svg);
+    });
+  }
+
+  /* ---------- count up ---------- */
+  if (!RM && 'IntersectionObserver' in window) {
+    const co = new IntersectionObserver(es => es.forEach(e => {
+      if (!e.isIntersecting) return; co.unobserve(e.target);
+      const end = +e.target.dataset.count, t0 = performance.now();
+      const tick = t => { const p = Math.min(1, (t - t0) / 1400), v = Math.round(end * (1 - Math.pow(1 - p, 3))); e.target.textContent = v; if (p < 1) requestAnimationFrame(tick); };
+      requestAnimationFrame(tick);
+    }), {threshold: .6});
+    $$('[data-count]').forEach(el => { el.textContent = '0'; co.observe(el); });
+  }
+
+  /* ---------- ink doodle: replay + parallax ---------- */
+  const ink = $('#ink');
+  if (ink && !RM) {
+    let last = Date.now();
+    ink.addEventListener('mouseenter', () => { if (Date.now() - last < 5500) return; last = Date.now(); ink.classList.remove('play'); void ink.getBoundingClientRect(); ink.classList.add('play'); });
+    addEventListener('scroll', () => { if (!$('#v-home').classList.contains('on')) return; const y = Math.min(scrollY, 700); ink.style.transform = 'translateY(' + (y * -0.12) + 'px) rotate(' + (y * -0.004) + 'deg)'; }, {passive: true});
+  }
+
+  /* ---------- project visuals tilt ---------- */
+  if (!RM) $$('.pv').forEach(pv => {
+    const ph = pv.querySelector('.phone');
+    pv.addEventListener('mousemove', e => { const r = pv.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; ph.style.transform = 'perspective(900px) rotateY(' + (x * 14) + 'deg) rotateX(' + (-y * 10) + 'deg) translateY(-6px)'; });
+    pv.addEventListener('mouseleave', () => { ph.style.transform = ''; });
+  });
+
+  /* ---------- case study TOC highlight ---------- */
+  if ('IntersectionObserver' in window) {
+    const to = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; const id = e.target.id; $$('.toc a').forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + id)); }), {rootMargin: '-40% 0px -55% 0px'});
+    $$('.cs-sec[id]').forEach(s => to.observe(s));
+  }
+
+  /* ---------- CV: save via Claude downloads when available, else open the PDF ---------- */
+  $$('.cvlink').forEach(a => a.addEventListener('click', async e => {
+    try {
+      const d = window.claude && window.claude.use ? await window.claude.use('downloads') : null;
+      if (!d) return;
+      e.preventDefault();
+      const blob = await fetch('cv.pdf').then(r => r.blob());
+      await d.save({filename: 'Bhoomika-Bhayani-CV.pdf', data: blob});
+    } catch (err) { /* fall back to opening the PDF */ }
+  }));
+
+  /* ---------- custom cursor (mouse only) ---------- */
+  if (!RM && matchMedia('(hover:hover) and (pointer:fine)').matches) {
+    const root = document.documentElement;
+    const dot = document.createElement('div'); dot.className = 'cc-dot';
+    const ring = document.createElement('div'); ring.className = 'cc-ring';
+    const tag = document.createElement('span'); ring.appendChild(tag);
+    document.body.append(ring, dot); root.classList.add('cc');
+    let mx = -100, my = -100, rx = -100, ry = -100;
+    addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; dot.style.transform = 'translate3d(' + mx + 'px,' + my + 'px,0)'; root.classList.add('cc-on'); }, {passive: true});
+    document.addEventListener('mouseleave', () => root.classList.remove('cc-on'));
+    const loop = () => { rx += (mx - rx) * .18; ry += (my - ry) * .18; ring.style.transform = 'translate3d(' + rx + 'px,' + ry + 'px,0)'; requestAnimationFrame(loop); };
+    loop();
+    addEventListener('mouseover', e => {
+      const t = e.target, pv = t.closest && t.closest('.pv'), link = t.closest && t.closest('a,button,.ink');
+      ring.classList.toggle('card', !!pv); ring.classList.toggle('link', !pv && !!link); root.classList.toggle('cc-hide', !!pv);
+      tag.textContent = pv ? (pv.getAttribute('href').startsWith('#') ? 'Read' : 'Open') : '';
+    });
+    addEventListener('mousedown', () => ring.classList.add('press'));
+    addEventListener('mouseup', () => ring.classList.remove('press'));
+    addEventListener('click', e => { for (let i = 0; i < 5; i++) { const s = document.createElement('span'); s.className = 'cc-spark'; s.textContent = '\u2726'; const a = Math.PI * 2 * i / 5 + Math.random() * .6, d = 22 + Math.random() * 16; s.style.left = e.clientX + 'px'; s.style.top = e.clientY + 'px'; s.style.setProperty('--dx', Math.cos(a) * d + 'px'); s.style.setProperty('--dy', Math.sin(a) * d + 'px'); document.body.appendChild(s); setTimeout(() => s.remove(), 750); } });
+  }
+
+  route(); onScroll();
+}
+</script>
+</body>
+</html>
